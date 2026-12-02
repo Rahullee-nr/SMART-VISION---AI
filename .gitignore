@@ -1,0 +1,25 @@
+
+# API keys and credentials
+.env
+.env.*
+cloud/serviceAccountKey.json
+!.env.example
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Private and generated data
+data/videos/
+data/snapshots/
+data/images/
+rag_index/
+runs/
+detections.csv
+
+# Model weights
+*.pt
+
+# Temporary files
+*.log
