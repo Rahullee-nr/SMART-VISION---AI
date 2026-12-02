@@ -5,6 +5,14 @@ SmartVision AI is an AI-powered surveillance system that combines YOLO object de
 
 It detects objects in video footage, stores detection information using Firebase Firestore, and allows users to ask questions about detection records through an AI assistant.
 
+## Screenshots
+
+### Dashboard
+![SmartVision AI Dashboard](screenshot/dashboard.png)
+
+### AI Assistant
+![SmartVision AI Assistant](screenshot/ai-assistant.png)
+
 ## Technologies Used
 - Python
 - YOLO26 – Object detection
